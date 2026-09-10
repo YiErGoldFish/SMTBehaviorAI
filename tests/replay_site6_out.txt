@@ -1,0 +1,50 @@
+﻿[信息] 站点6（投板站-软板） 模型: D:\Program\AIProgram\YoloTrain\BehaviorAI\./model/site6-v8n-20260623.pt conf=0.85 工序: ['Tray放置', 'FPCB放置', '盖cover']
+.venv\Scripts\python.exe : 2026-08-07 10:18:41 [info_logger] INFO  ModBus设备管理已禁用（模拟模式），配置: 192.168.1.7:8234
+所在位置 行:1 字符: 47
++ ... BehaviorAI; .venv\Scripts\python.exe tests\replay_video_test.py --sit ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-08-07 10:1...92.168.1.7:8234:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-08-07 10:18:41 [modbus_logger] INFO  [初始化] 模式=禁用(模拟) | IP=192.168.1.7 | 端口=8234
+2026-08-07 10:18:41 [info_logger] INFO  ModBus设备管理器已初始化 - 输入通道:[4], 输出通道:[8, 9]
+2026-08-07 10:18:41 [info_logger] INFO  开始新的录制周期 -> D:/Program/AIProgram/YoloTrain/BehaviorAI/log/videos\投板站-软板
+2026-08-07 10:18:41 [info_logger] INFO  检测到手套，进入预备状态
+2026-08-07 10:18:43 [info_logger] INFO  Bottom消失且检测到Tray，Tray放置完成
+2026-08-07 10:18:57 [info_logger] INFO  检测到2个FPCB在Tray内，FPCB放置成功
+2026-08-07 10:19:04 [info_logger] INFO  检测到cover，盖cover完成
+2026-08-07 10:19:14 [info_logger] WARNING  周期错误汇总 - 疑似未正确佩戴手套(1帧)
+2026-08-07 10:19:14 [info_logger] WARNING  异常周期 -> ERROR_投板站-软板_20260807_101914.mp4 (488帧, 32.3s)
+2026-08-07 10:19:14 [info_logger] INFO  流程正常完成，1个计入OK
+2026-08-07 10:19:14 [info_logger] INFO  统计数据更新 - 总计: 1, 正确: 1, 错误: 0, NG率: 0.00%
+2026-08-07 10:19:15 [info_logger] INFO  开始新的录制周期 -> D:/Program/AIProgram/YoloTrain/BehaviorAI/log/videos\投板站-软板
+2026-08-07 10:19:15 [info_logger] INFO  检测到手套，进入预备状态
+2026-08-07 10:19:17 [info_logger] WARNING  强制停止，保留未完成视频: INTERRUPTED_投板站-软板_20260807_101917.mp4
+2026-08-07 10:19:17 [info_logger] INFO  信号监控线程已停止
+[淇℃伅] 璁惧: cuda:0 | 鐩爣璺熻釜: 寮€鍚?ByteTrack)
+[淇℃伅] 瑙嗛甯х巼: 25.0 FPS | 鎬诲抚鏁? 855 | 鍥炴斁闂撮殧: 40.0ms
+  [   0.08s 甯?   2] INIT -> READY [棰勫]
+  [   2.00s 甯?  50] READY -> TRAY_PLACE [Tray鏀剧疆]
+[璀﹀憡] 鎺ㄧ悊鑰楁椂(43ms)瓒呰繃甯ч棿闅?40ms)锛屽洖鏀惧凡鎱簬瀹炴椂锛屾椂闂寸被閫昏緫灏嗗け鐪?
+  [  14.56s 甯? 364] TRAY_PLACE -> FPCB_PLACE [FPCB鏀剧疆]
+  [  21.56s 甯? 539] FPCB_PLACE -> COVER [鐩朿over]
+  [  30.76s 甯? 769] COVER -> INIT [鍒濆鐘舵€乚
+  [  30.76s 甯? 769] >>> 鍛ㄦ湡缁撶畻锛氭€昏1 姝ｇ‘1 閿欒0
+  [  32.12s 甯? 803] INIT -> READY [棰勫]
+
+================================================================
+  鍥炴斁瀹屾垚锛?52甯?/ 瑙嗛34.1s / 澧欓挓36.4s
+  鏈€缁堢姸鎬? READY
+  缁熻 - 鎬昏: 1 | 姝ｇ‘: 1 | 閿欒: 0
+  鐘舵€佽縼绉?6 娆★細
+       0.08s  INIT -> READY [棰勫]
+       2.00s  READY -> TRAY_PLACE [Tray鏀剧疆]
+      14.56s  TRAY_PLACE -> FPCB_PLACE [FPCB鏀剧疆]
+      21.56s  FPCB_PLACE -> COVER [鐩朿over]
+      30.76s  COVER -> INIT [鍒濆鐘舵€乚
+      32.12s  INIT -> READY [棰勫]
+  [璀﹀憡] 瑙嗛缁撴潫鏃剁姸鎬佹満鏈洖鍒癐NIT锛堝仠鍦≧EADY锛夛細鏈€鍚庝竴涓懆鏈熸湭缁撶畻锛岃棰戝彲鑳借鎴柇鎴栨祦绋嬫湭璧板畬
+  鏃堕棿绾緾SV: tests\replay_site6.csv
+================================================================
+[hevc @ 000001b38049e300] Could not find ref with POC 41
+[hevc @ 000001b38049e780] Could not find ref with POC 44

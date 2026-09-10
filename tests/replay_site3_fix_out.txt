@@ -1,0 +1,42 @@
+﻿[信息] 站点3（Tray盘上IC站） 模型: D:\Program\AIProgram\YoloTrain\BehaviorAI\./model/site3-11n.pt conf=0.75 工序: ['取tray盘', 'IC放置', 'IC按压', 'IC目检']
+.venv\Scripts\python.exe : 2026-08-07 10:48:12 [info_logger] INFO  ModBus设备管理已禁用（模拟模式），配置: 192.168.1.7:8234
+所在位置 行:1 字符: 47
++ ... BehaviorAI; .venv\Scripts\python.exe tests\replay_video_test.py --sit ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-08-07 10:4...92.168.1.7:8234:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-08-07 10:48:12 [modbus_logger] INFO  [初始化] 模式=禁用(模拟) | IP=192.168.1.7 | 端口=8234
+2026-08-07 10:48:12 [info_logger] INFO  ModBus设备管理器已初始化 - 输入通道:[2], 输出通道:[4, 5]
+2026-08-07 10:48:17 [info_logger] INFO  开始新的录制周期 -> D:/Program/AIProgram/YoloTrain/BehaviorAI/log/videos\site3
+2026-08-07 10:48:17 [info_logger] INFO  检测到clip-open，进入预备状态
+2026-08-07 10:48:25 [info_logger] INFO  检测到IC放置
+2026-08-07 10:48:28 [info_logger] INFO  检测到IC按压
+2026-08-07 10:48:35 [info_logger] INFO  检测到IC目检
+2026-08-07 10:49:33 [info_logger] INFO  流程正常完成，1个计入OK
+2026-08-07 10:49:33 [info_logger] INFO  统计数据更新 - 总计: 1, 正确: 1, 错误: 0, NG率: 0.00%
+2026-08-07 10:49:42 [info_logger] INFO  信号监控线程已停止
+[淇℃伅] 璁惧: cuda:0 | 鐩爣璺熻釜: 寮€鍚?ByteTrack)
+[淇℃伅] 瑙嗛甯х巼: 25.0 FPS | 鎬诲抚鏁? 2158 | 鍥炴斁闂撮殧: 40.0ms
+  [   3.32s 甯?  83] INIT -> READY [棰勫]
+  [  11.36s 甯? 284] READY -> IC_PLACE [IC鏀剧疆]
+[璀﹀憡] 鎺ㄧ悊鑰楁椂(45ms)瓒呰繃甯ч棿闅?40ms)锛屽洖鏀惧凡鎱簬瀹炴椂锛屾椂闂寸被閫昏緫灏嗗け鐪?
+  [  13.96s 甯? 349] IC_PLACE -> IC_PRESS [IC鎸夊帇]
+  [  20.40s 甯? 510] IC_PRESS -> IC_INSPECT [IC鐩]
+  [  77.52s 甯?1938] IC_INSPECT -> INIT [缁撴潫]
+  [  77.52s 甯?1938] >>> 鍛ㄦ湡缁撶畻锛氭€昏1 姝ｇ‘1 閿欒0
+
+================================================================
+  鍥炴斁瀹屾垚锛?155甯?/ 瑙嗛86.2s / 澧欓挓90.3s
+  鏈€缁堢姸鎬? INIT
+  缁熻 - 鎬昏: 1 | 姝ｇ‘: 1 | 閿欒: 0
+  鐘舵€佽縼绉?5 娆★細
+       3.32s  INIT -> READY [棰勫]
+      11.36s  READY -> IC_PLACE [IC鏀剧疆]
+      13.96s  IC_PLACE -> IC_PRESS [IC鎸夊帇]
+      20.40s  IC_PRESS -> IC_INSPECT [IC鐩]
+      77.52s  IC_INSPECT -> INIT [缁撴潫]
+  鏃堕棿绾緾SV: tests\replay_site3_fix.csv
+================================================================
+[hevc @ 0000024580101bc0] Could not find ref with POC 42
+[hevc @ 0000024591afcc00] Could not find ref with POC 45

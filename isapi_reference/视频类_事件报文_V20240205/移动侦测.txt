@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<EventNotificationAlert xmlns="http://www.isapi.org/ver20/XMLSchema" version="2.0">
+  <!--ro, req, object, EventNotificationAlert, attr:version{req, string, 协议版本}-->
+  <ipAddress>
+    <!--ro, opt, string, Ipv4地址-->172.6.64.7
+  </ipAddress>
+  <ipv6Address>
+    <!--ro, opt, string, Ipv6地址-->1080:0:0:0:8:800:200C:417A
+  </ipv6Address>
+  <portNo>
+    <!--ro, opt, int, 设备通信端口-->1
+  </portNo>
+  <protocol>
+    <!--ro, opt, enum, 传输通信协议, subType:string, [HTTP#HTTP,HTTPS#HTTPS,EHome#EHome]-->HTTP
+  </protocol>
+  <macAddress>
+    <!--ro, opt, string, MAC-->test
+  </macAddress>
+  <dynChannelID>
+    <!--ro, opt, string, 数字通道号-->1
+  </dynChannelID>
+  <channelID>
+    <!--ro, opt, string, 通道号-->1
+  </channelID>
+  <releatedChannelList>
+    <!--ro, opt, string, 报警关联(同源)通道列表(与channelID在同一个相机上的通道), desc:用于平台收到报警时展示预览或回放,多个通道号用逗号隔开-->1,2,3
+  </releatedChannelList>
+  <dateTime>
+    <!--ro, req, datetime, 事件触发时间-->2017-04-22T15:39:01+08:0
+  </dateTime>
+  <activePostCount>
+    <!--ro, req, int, 事件触发次数-->1
+  </activePostCount>
+  <eventType>
+    <!--ro, req, enum, 事件类型, subType:string, [VMD#移动侦测]-->VMD
+  </eventType>
+  <eventState>
+    <!--ro, req, enum, 事件是否有效, subType:string, [active#active,inactive#inactive], desc:事件是否有效，针对持续性事件-->active
+  </eventState>
+  <eventDescription>
+    <!--ro, req, string, 事件英文描述-->test
+  </eventDescription>
+  <DetectionRegionList>
+    <!--ro, opt, array, 专家模式中才支持检测区域描述, subType:object-->
+    <DetectionRegionEntry>
+      <!--ro, opt, object, 专家模式中检测区域内信息描述, desc:专家模式中检测区域内信息描述-->
+      <regionID>
+        <!--ro, req, string, 检测区域ID-->test
+      </regionID>
+      <sensitivityLevel>
+        <!--ro, req, int, 灵敏度, range:[0,100]-->1
+      </sensitivityLevel>
+      <RegionCoordinatesList>
+        <!--ro, req, array, 检测区域坐标列表, subType:object, range:[0,4], desc:矩形-->
+        <RegionCoordinates>
+          <!--ro, opt, object, 检测区域坐标, desc:屏幕左上角为坐标原点-->
+          <positionX>
+            <!--ro, req, int, X坐标, range:[0,1000]-->1
+          </positionX>
+          <positionY>
+            <!--ro, req, int, Y坐标, range:[0,1000]-->1
+          </positionY>
+        </RegionCoordinates>
+      </RegionCoordinatesList>
+    </DetectionRegionEntry>
+  </DetectionRegionList>
+  <channelName>
+    <!--ro, opt, string, 通道名称-->test
+  </channelName>
+  <deviceID>
+    <!--ro, opt, string, 设备ID-->1
+  </deviceID>
+  <Extensions>
+    <!--ro, opt, object, Extensions-->
+    <serialNumber>
+      <!--ro, req, string, 序列号-->test
+    </serialNumber>
+    <eventPush>
+      <!--ro, req, string, 事件推送内容-->test
+    </eventPush>
+  </Extensions>
+  <targetType>
+    <!--ro, opt, string, 目标分类, desc:不支持人车分类的移动侦测时,无须返回该节点,human#人;vehicle#车;human,vehicle#人+车-->human
+  </targetType>
+  <bkgUrl>
+    <!--ro, opt, string, 背景侦测图片的URL-->test
+  </bkgUrl>
+  <URLCertificationType>
+    <!--ro, opt, enum, 图片url认证方式, subType:string, [no#无（这个是针对武汉云存储协议）,digest#摘要认证（这个针对设备本地存储返回URL的方式]-->no
+  </URLCertificationType>
+  <DevicePositionInfo>
+    <!--ro, opt, object, 设备位置信息, desc:触发事件时，设备当前位置信息，主要为车载设备实现-->
+    <divisionEW>
+      <!--ro, opt, enum, 东西半球, subType:string, [E#东半球,W#西半球]-->E
+    </divisionEW>
+    <longitude>
+      <!--ro, opt, int, 经度, desc:实际度*3600*100+实际分*60*100+实际秒*100-->100
+    </longitude>
+    <divisionNS>
+      <!--ro, opt, enum, 南北半球, subType:string, [N#北半球,S#南半球]-->N
+    </divisionNS>
+    <latitude>
+      <!--ro, opt, int, 纬度, desc:实际度*3600*100+实际分*60*100+实际秒*100-->100
+    </latitude>
+    <direction>
+      <!--ro, opt, int, 车辆方向, desc:实际方向（以度为单位，正北方向为0，顺时针方向计算）*100-->100
+    </direction>
+    <speed>
+      <!--ro, opt, int, 速度, desc:厘米/小时-->100
+    </speed>
+    <height>
+      <!--ro, opt, int, 高度, unit:cm, unitType:长度, desc:厘米-->1
+    </height>
+  </DevicePositionInfo>
+  <VMDBackgroundImageResolution>
+    <!--ro, opt, object, 移动侦测背景图片的分辨率, desc:归一化坐标转换成实际分辨率坐标时,需要依赖此节点-->
+    <height>
+      <!--ro, req, int, 分辨率高, unit:px, unitType:图像显示-->1
+    </height>
+    <width>
+      <!--ro, req, int, 分辨率宽, unit:px, unitType:图像显示-->1
+    </width>
+  </VMDBackgroundImageResolution>
+  <detectionPictureTransType>
+    <!--ro, opt, enum, 背景侦测图片上报类型, subType:string, [url#URL,binary#二进制], desc:当类型为url类型时bkgUrl字段必须要上报-->url
+  </detectionPictureTransType>
+  <detectionPicturesNumber>
+    <!--ro, opt, int, 上报图片数量, range:[1,100], desc:图片上报数量默认为1-->1
+  </detectionPicturesNumber>
+</EventNotificationAlert>

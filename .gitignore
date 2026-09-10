@@ -1,0 +1,70 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# PyInstaller
+*.manifest
+*.spec.backup
+
+# Logs
+*.log
+log/
+
+# Data files (Excel statistics, videos, etc.)
+data/*.xlsx
+data/*.csv
+data/videos/
+data/statistics.xlsx
+
+# Config files with sensitive info
+config.ini
+*.ini.bak
+
+# Model weights (large files)
+model/*.pt
+model/*.onnx
+model/*.engine
+
+# Test videos (too large for GitHub 100MB limit)
+tests/test_video/site7_test.mp4
+
+# Temporary files
+*.tmp
+temp/
+_tmp/
+
+# Test results
+test_results.log
+startup_error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Qoder and other tool caches
+.qoder/
+.trae/

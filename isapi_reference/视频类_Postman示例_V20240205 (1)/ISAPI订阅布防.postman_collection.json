@@ -1,0 +1,185 @@
+{
+	"info": {
+		"_postman_id": "358d3836-00ae-42d6-b40f-35b4822a4157",
+		"name": "ISAPI订阅布防",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "报警布防",
+			"request": {
+				"auth": {
+					"type": "digest",
+					"digest": [
+						{
+							"key": "password",
+							"value": "hik12345",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "string"
+						},
+						{
+							"key": "disableRetryRequest",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "algorithm",
+							"value": "MD5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://10.19.36.108/ISAPI/Event/notification/alertStream",
+					"protocol": "http",
+					"host": [
+						"10",
+						"19",
+						"36",
+						"108"
+					],
+					"path": [
+						"ISAPI",
+						"Event",
+						"notification",
+						"alertStream"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "报警订阅",
+			"request": {
+				"auth": {
+					"type": "digest",
+					"digest": [
+						{
+							"key": "password",
+							"value": "hik12345",
+							"type": "string"
+						},
+						{
+							"key": "realm",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "nonce",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "nonceCount",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "algorithm",
+							"value": "MD5",
+							"type": "string"
+						},
+						{
+							"key": "disableRetryRequest",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "qop",
+							"value": "auth",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<SubscribeEvent xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n<format>json</format>\r\n<heartbeat>15</heartbeat>\r\n<eventMode>all</eventMode>\r\n</SubscribeEvent>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "10.16.36.30/ISAPI/Event/notification/subscribeEvent",
+					"host": [
+						"10",
+						"16",
+						"36",
+						"30"
+					],
+					"path": [
+						"ISAPI",
+						"Event",
+						"notification",
+						"subscribeEvent"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "布防订阅能力集接口",
+			"request": {
+				"auth": {
+					"type": "digest",
+					"digest": [
+						{
+							"key": "password",
+							"value": "hik12345",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "string"
+						},
+						{
+							"key": "disableRetryRequest",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "algorithm",
+							"value": "MD5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://10.19.36.14:80/ISAPI/Event/notification/subscribeEventCap",
+					"protocol": "http",
+					"host": [
+						"10",
+						"19",
+						"36",
+						"14"
+					],
+					"port": "80",
+					"path": [
+						"ISAPI",
+						"Event",
+						"notification",
+						"subscribeEventCap"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

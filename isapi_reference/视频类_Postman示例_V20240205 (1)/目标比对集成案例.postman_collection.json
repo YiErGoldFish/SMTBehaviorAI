@@ -1,0 +1,1721 @@
+{
+	"info": {
+		"_postman_id": "ed6c9c01-eb7b-4aa9-928c-f25b69994946",
+		"name": "目标比对集成案例",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27696415"
+	},
+	"item": [
+		{
+			"name": "前端设备",
+			"item": [
+				{
+					"name": "目标比对",
+					"item": [
+						{
+							"name": "配置目标比对参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<FaceContrastList version=\"2.0\" xmlns=\"http://www.hikvision.com/ver20/XMLSchema\">\r\n    <FaceContrast>\r\n        <id>1</id>\r\n        <faceContrastType>faceContrast</faceContrastType>\r\n        <contrastFailureAlarmUpload>true</contrastFailureAlarmUpload>\r\n        <contrastSuccessAlarmout>true</contrastSuccessAlarmout>\r\n        <contrastFailureAlarmout>false</contrastFailureAlarmout>\r\n        <strangerEnabled>true</strangerEnabled>\r\n    </FaceContrast>\r\n</FaceContrastList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/channels/1/faceContrast",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"channels",
+										"1",
+										"faceContrast"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标库联动配置",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<EventTrigger version=\"2.0\" xmlns=\"http://www.hikvision.com/ver20/XMLSchema\">\r\n    <id>faceLib-1</id>\r\n    <eventType>faceLib</eventType>\r\n    <eventDescription>faceLib Event trigger Information</eventDescription>\r\n    <videoInputChannelID>1</videoInputChannelID>\r\n    <dynVideoInputChannelID>1</dynVideoInputChannelID>\r\n    <EventTriggerNotificationList>\r\n        <EventTriggerNotification>\r\n            <id>IO-1</id>\r\n            <notificationMethod>IO</notificationMethod>\r\n            <notificationRecurrence>beginning</notificationRecurrence>\r\n            <outputIOPortID>1</outputIOPortID>\r\n        </EventTriggerNotification>\r\n        <EventTriggerNotification>\r\n            <id>center</id>\r\n            <notificationMethod>center</notificationMethod>\r\n            <notificationRecurrence>beginning</notificationRecurrence>\r\n        </EventTriggerNotification>\r\n        <EventTriggerNotification>\r\n            <id>FTP</id>\r\n            <notificationMethod>FTP</notificationMethod>\r\n            <notificationRecurrence>beginning</notificationRecurrence>\r\n        </EventTriggerNotification>\r\n    </EventTriggerNotificationList>\r\n</EventTrigger>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Event/triggers/faceLib-1/1",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"triggers",
+										"faceLib-1",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标库单个通道时间布防参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Schedule version=\"2.0\" xmlns=\"http://www.hikvision.com/ver20/XMLSchema\">\r\n    <id>faceLib-1</id>\r\n    <eventType>faceLib</eventType>\r\n    <videoInputChannelID>1</videoInputChannelID>\r\n    <TimeBlockList size=\"8\" >\r\n        <TimeBlock>\r\n            <dayOfWeek>1</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>2</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>3</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>4</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>5</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>6</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>7</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n    </TimeBlockList>\r\n</Schedule>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Event/schedules/faceLib/1/1",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"schedules",
+										"faceLib",
+										"1",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "建立布防订阅连接",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<SubscribeEvent xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <heartbeat>1</heartbeat>\r\n  <channelMode>list</channelMode>\r\n  <eventMode>list</eventMode>\r\n  <EventList>\r\n    <Event>\r\n      <type>alarmResult</type>\r\n    </Event>\r\n  </EventList>\r\n</SubscribeEvent>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.36.115/ISAPI/Event/notification/subscribeEvent?deployID=1",
+									"host": [
+										"10",
+										"17",
+										"36",
+										"115"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"notification",
+										"subscribeEvent"
+									],
+									"query": [
+										{
+											"key": "deployID",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "查询目标比对报警",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"utf-8\"?>\r\n<FCSearchDescription>\r\n    <searchID>068C1FE5-F03B-4A86-8B07-F1EE8DB4AAAF</searchID>\r\n    <snapStartTime>2023-05-25T00:00:00Z</snapStartTime>\r\n    <snapEndTime>2023-05-25T23:59:59Z</snapEndTime>\r\n    <maxResults>20</maxResults>\r\n    <searchResultPosition>1</searchResultPosition>\r\n    <ChannelList>\r\n        <Channel>\r\n            <channelID>1</channelID>\r\n        </Channel>\r\n    </ChannelList>\r\n</FCSearchDescription>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Intelligent/FDLib/FCSearch",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"FCSearch"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "目标库管理",
+					"item": [
+						{
+							"name": "获取全部目标库信息",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "创建目标库",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"UTF-8\"?>\r\n    <CreateFDLibList>\r\n        <CreateFDLib>\r\n        <id>3</id>\r\n        <name>123</name>\r\n        <thresholdValue>60</thresholdValue>\r\n        <customInfo/>\r\n    </CreateFDLib>\r\n</CreateFDLibList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "获取目标比对库全部配置",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标比对库全部参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"UTF-8\"?>\r\n<FDLibBaseCfgList>\r\n    <FDLibBaseCfg>\r\n        <id>1</id>\r\n        <FDID>1</FDID>\r\n        <name>test</name>\r\n        <thresholdValue>60</thresholdValue>\r\n        <customInfo/>\r\n    </FDLibBaseCfg>\r\n</FDLibBaseCfgList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "删除单个目标库",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Intelligent/FDLib/1",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "目标库记录管理",
+					"item": [
+						{
+							"name": "添加目标图片（二进制图片下发）",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "FaceAppendData",
+											"value": "<?xml version='1.0' encoding='UTF-8'?><FaceAppendData><name>321</name><bornTime>2000-01-01</bornTime><certificateNumber></certificateNumber></FaceAppendData>",
+											"type": "default"
+										},
+										{
+											"key": "importImage",
+											"type": "file",
+											"src": "/C:/Users/jinchuqi/Documents/HikLink_Files/jinchuqi/received/2b23d75c47251a88150321de9c3a8c04.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/3/picture",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"3",
+										"picture"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "添加目标图片（url下发）",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version='1.0' encoding='UTF-8'?>\r\n<FaceAppendData>\r\n    <picURL>10.19.36.117:82/a.jpg</picURL>\r\n    <name>321</name>\r\n    <bornTime>2000-01-01</bornTime>\r\n    <certificateNumber></certificateNumber>\r\n</FaceAppendData>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/1/picture",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"1",
+										"picture"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "更新目标图片",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<ImageData xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <picType>url</picType>\r\n  <picUrl>http://10.19.36.117:80/a.jpg</picUrl>\r\n</ImageData>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/3/picture/1/imageData",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"3",
+										"picture",
+										"1",
+										"imageData"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "查询目标图片",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<FDSearchDescription xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <searchID>test</searchID>\r\n  <searchResultPosition>1</searchResultPosition>\r\n  <maxResults>1</maxResults>\r\n  <FDID>3</FDID>\r\n</FDSearchDescription>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/FDSearch?security=<security>&iv=<iv>&identityKey=<identityKey>",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"FDSearch"
+									],
+									"query": [
+										{
+											"key": "security",
+											"value": "<security>"
+										},
+										{
+											"key": "iv",
+											"value": "<iv>"
+										},
+										{
+											"key": "identityKey",
+											"value": "<identityKey>"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "删除目标图片",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/3/picture/1",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"3",
+										"picture",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "后端设备",
+			"item": [
+				{
+					"name": "目标比对",
+					"item": [
+						{
+							"name": "配置目标比对参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\r\n<FaceContrastList version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\">\r\n    <FaceContrast>\r\n        <id>1</id>\r\n        <enable>true</enable>\r\n        <faceContrastType>faceContrast</faceContrastType>\r\n        <thresholdValue>75</thresholdValue>\r\n        <FDLibList></FDLibList>\r\n        <contrastFailureAlarmUpload>true</contrastFailureAlarmUpload>\r\n        <alarmOutType>off</alarmOutType>\r\n        <realTimeContrast>true</realTimeContrast>\r\n    </FaceContrast>\r\n    <FaceContrast>\r\n        <id>2</id>\r\n        <enable>false</enable>\r\n        <faceContrastType>whitelistFaceContrast</faceContrastType>\r\n        <thresholdValue>70</thresholdValue>\r\n        <FDLibList></FDLibList>\r\n        <contrastSuccessAlarmUpload>false</contrastSuccessAlarmUpload>\r\n        <alarmOutType>off</alarmOutType>\r\n        <realTimeContrast>true</realTimeContrast>\r\n    </FaceContrast>\r\n</FaceContrastList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/channels/1/faceContrast",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"channels",
+										"1",
+										"faceContrast"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标比对联动方式参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\r\n<EventTrigger version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\">\r\n    <id>faceContrast-3</id>\r\n    <eventType>faceContrast</eventType>\r\n    <dynVideoInputChannelID>3</dynVideoInputChannelID>\r\n    <EventTriggerNotificationList>\r\n        <EventTriggerNotification>\r\n            <id>record-3</id>\r\n            <notificationMethod>record</notificationMethod>\r\n            <dynVideoInputID>3</dynVideoInputID>\r\n        </EventTriggerNotification>\r\n        <EventTriggerNotification>\r\n            <id>center</id>\r\n            <notificationMethod>center</notificationMethod>\r\n        </EventTriggerNotification>\r\n    </EventTriggerNotificationList>\r\n</EventTrigger>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.36.115/ISAPI/Event/triggers/faceContrast-3",
+									"host": [
+										"10",
+										"17",
+										"36",
+										"115"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"triggers",
+										"faceContrast-3"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标比对单个通道时间布防参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\r\n<Schedule version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\">\r\n    <id>faceContrast-2</id>\r\n    <eventType>faceContrast</eventType>\r\n    <videoInputChannelID>2</videoInputChannelID>\r\n    <TimeBlockList size=\"8\">\r\n        <TimeBlock>\r\n            <dayOfWeek>1</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>2</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>3</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>4</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>5</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>6</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n        <TimeBlock>\r\n            <dayOfWeek>7</dayOfWeek>\r\n            <TimeRange>\r\n                <beginTime>00:00:00</beginTime>\r\n                <endTime>24:00:00</endTime>\r\n            </TimeRange>\r\n        </TimeBlock>\r\n    </TimeBlockList>\r\n    <HolidayBlockList></HolidayBlockList>\r\n</Schedule>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.36.22/ISAPI/Event/schedules/faceContrast/faceContrast-2",
+									"host": [
+										"10",
+										"17",
+										"36",
+										"22"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"schedules",
+										"faceContrast",
+										"faceContrast-2"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "建立布防订阅连接",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<SubscribeEvent xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <heartbeat>1</heartbeat>\r\n  <channelMode>list</channelMode>\r\n  <eventMode>list</eventMode>\r\n  <EventList>\r\n    <Event>\r\n      <type>alarmResult</type>\r\n    </Event>\r\n  </EventList>\r\n</SubscribeEvent>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.36.115/ISAPI/Event/notification/subscribeEvent?deployID=1",
+									"host": [
+										"10",
+										"17",
+										"36",
+										"115"
+									],
+									"path": [
+										"ISAPI",
+										"Event",
+										"notification",
+										"subscribeEvent"
+									],
+									"query": [
+										{
+											"key": "deployID",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "查询目标比对报警",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"utf-8\"?>\r\n<FCSearchDescription>\r\n    <searchID>068C1FE5-F03B-4A86-8B07-F1EE8DB4AAAF</searchID>\r\n    <snapStartTime>2023-05-25T00:00:00Z</snapStartTime>\r\n    <snapEndTime>2023-05-25T23:59:59Z</snapEndTime>\r\n    <maxResults>20</maxResults>\r\n    <searchResultPosition>1</searchResultPosition>\r\n    <ChannelList>\r\n        <Channel>\r\n            <channelID>1</channelID>\r\n        </Channel>\r\n    </ChannelList>\r\n</FCSearchDescription>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.134/ISAPI/Intelligent/FDLib/FCSearch",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"134"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"FCSearch"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "目标库管理",
+					"item": [
+						{
+							"name": "创建目标库",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"UTF-8\"?>\r\n    <CreateFDLibList>\r\n        <CreateFDLib>\r\n        <id>3</id>\r\n        <name>123</name>\r\n        <thresholdValue>60</thresholdValue>\r\n        <customInfo/>\r\n    </CreateFDLib>\r\n</CreateFDLibList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "获取全部目标库信息",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "10.17.35.101/ISAPI/Intelligent/FDLib?format=json",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									],
+									"query": [
+										{
+											"key": "format",
+											"value": "json"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "获取目标比对库全部配置",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "配置目标比对库全部参数",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"UTF-8\"?>\r\n<FDLibBaseCfgList>\r\n    <FDLibBaseCfg>\r\n        <id>1</id>\r\n        <FDID>4</FDID>\r\n        <name>312</name>\r\n        <thresholdValue>60</thresholdValue>\r\n        <customInfo/>\r\n    </FDLibBaseCfg>\r\n</FDLibBaseCfgList>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "删除单个目标库",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "abcd1234",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "10.65.70.130/ISAPI/Intelligent/FDLib/4",
+									"host": [
+										"10",
+										"65",
+										"70",
+										"130"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"4"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "目标库记录管理",
+					"item": [
+						{
+							"name": "添加目标图片（二进制图片下发）",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "FaceAppendData",
+											"value": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\n<PictureUploadData xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\n  <FDID>2BF80DB407A6403588E65092DD1FC702</FDID>\n  <FaceAppendData>\n    <bornTime>2001-01-01</bornTime>\n    <name>ceshi</name>\n    <sex>male</sex>\n  </FaceAppendData>\n</PictureUploadData>\n",
+											"type": "default"
+										},
+										{
+											"key": "importImage",
+											"type": "file",
+											"src": "/C:/Users/jinchuqi/Documents/HikLink_Files/jinchuqi/received/2b23d75c47251a88150321de9c3a8c04.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "10.17.35.101/ISAPI/Intelligent/FDLib/pictureUpload",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"pictureUpload"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "添加目标图片（url下发）",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<PictureUploadData xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <FDID>2BF80DB407A6403588E65092DD1FC702</FDID>\r\n  <FaceAppendData>\r\n    <bornTime>2001-01-01</bornTime>\r\n    <name>ceshi</name>\r\n    <sex>male</sex>\r\n  </FaceAppendData>\r\n  <picURL>10.19.36.117:82/a.jpg</picURL>\r\n</PictureUploadData>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.35.101/ISAPI/Intelligent/FDLib/pictureUpload?security=<security>&iv=<iv>&identityKey=<identityKey>&type=<type>&dataType=<dataType>&pictureSaveMode=<pictureSaveMode>",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"pictureUpload"
+									],
+									"query": [
+										{
+											"key": "security",
+											"value": "<security>"
+										},
+										{
+											"key": "iv",
+											"value": "<iv>"
+										},
+										{
+											"key": "identityKey",
+											"value": "<identityKey>"
+										},
+										{
+											"key": "type",
+											"value": "<type>"
+										},
+										{
+											"key": "dataType",
+											"value": "<dataType>"
+										},
+										{
+											"key": "pictureSaveMode",
+											"value": "<pictureSaveMode>"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "查询目标图片数据",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version: \"1.0\" encoding=\"utf-8\"?>\r\n<FDSearchDescription>\r\n    <pictureStatus>normal</pictureStatus>\r\n    <FDID>2BF80DB407A6403588E65092DD1FC702</FDID>\r\n    <OccurrencesInfo>\r\n        <enabled>true</enabled>\r\n        <occurrences>0</occurrences>\r\n        <occurrencesSearchType>greaterThanOrEqual</occurrencesSearchType>\r\n    </OccurrencesInfo>\r\n    <searchID>6B7C9C6B-1930-4A72-9C93-A1A6309A5555</searchID>\r\n    <maxResults>30</maxResults>\r\n    <searchResultPosition>0</searchResultPosition>\r\n</FDSearchDescription>",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://10.17.35.101/ISAPI/Intelligent/FDLib/FDSearch",
+									"protocol": "http",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"FDSearch"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "更新目标图片",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "disableRetryRequest",
+											"value": false,
+											"type": "boolean"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n\r\n<ImageData xmlns=\"http://www.isapi.org/ver20/XMLSchema\" version=\"2.0\">\r\n  <picType>url</picType>\r\n  <picUrl>10.19.36.117:82/a.jpg</picUrl>\r\n</ImageData>\r\n",
+									"options": {
+										"raw": {
+											"language": "xml"
+										}
+									}
+								},
+								"url": {
+									"raw": "10.17.35.101/ISAPI/Intelligent/FDLib/FE24FA5A5F804EA7A35B39E90C29D49A/picture/76878BA08E09422197F57643568F756D/imageData?security=<security>&iv=<iv>&identityKey=<identityKey>&FDType=<FDType>&modeling=<modeling>",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"FE24FA5A5F804EA7A35B39E90C29D49A",
+										"picture",
+										"76878BA08E09422197F57643568F756D",
+										"imageData"
+									],
+									"query": [
+										{
+											"key": "security",
+											"value": "<security>"
+										},
+										{
+											"key": "iv",
+											"value": "<iv>"
+										},
+										{
+											"key": "identityKey",
+											"value": "<identityKey>"
+										},
+										{
+											"key": "FDType",
+											"value": "<FDType>"
+										},
+										{
+											"key": "modeling",
+											"value": "<modeling>"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "删除目标图片",
+							"request": {
+								"auth": {
+									"type": "digest",
+									"digest": [
+										{
+											"key": "password",
+											"value": "hik12345",
+											"type": "string"
+										},
+										{
+											"key": "username",
+											"value": "admin",
+											"type": "string"
+										},
+										{
+											"key": "algorithm",
+											"value": "MD5",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://10.17.35.101/ISAPI/Intelligent/FDLib/2BF80DB407A6403588E65092DD1FC702/picture/FF102A4D2E3942BD9DBE7B2B1A6E2566",
+									"protocol": "http",
+									"host": [
+										"10",
+										"17",
+										"35",
+										"101"
+									],
+									"path": [
+										"ISAPI",
+										"Intelligent",
+										"FDLib",
+										"2BF80DB407A6403588E65092DD1FC702",
+										"picture",
+										"FF102A4D2E3942BD9DBE7B2B1A6E2566"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

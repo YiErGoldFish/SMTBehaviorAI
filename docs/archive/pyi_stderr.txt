@@ -1,0 +1,146 @@
+105 INFO: PyInstaller: 6.19.0, contrib hooks: 2026.1
+106 INFO: Python: 3.13.12
+120 INFO: Platform: Windows-11-10.0.26200-SP0
+120 INFO: Python environment: D:\Program\AIProgram\YoloTrain\BehaviorAI\.venv
+122 INFO: Module search paths (PYTHONPATH):
+['D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Scripts\\python313.zip',
+ 'D:\\Develop\\Language\\Python\\python313\\DLLs',
+ 'D:\\Develop\\Language\\Python\\python313\\Lib',
+ 'D:\\Develop\\Language\\Python\\python313',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\Windows',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\tools',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config',
+ 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\ui']
+353 INFO: Appending 'datas' from .spec
+354 INFO: checking Analysis
+431 INFO: Building because excludes changed
+431 INFO: Looking for Python shared library...
+431 INFO: Using Python shared library: D:\Program\AIProgram\YoloTrain\BehaviorAI\.venv\Scripts\python313.dll
+431 INFO: Running Analysis Analysis-00.toc
+431 INFO: Target bytecode optimization level: 0
+432 INFO: Initializing module dependency graph...
+433 INFO: Initializing module graph hook caches...
+445 INFO: Analyzing modules for base_library.zip ...
+1165 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+1599 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+2265 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4151 INFO: Caching module dependency graph...
+4173 INFO: Analyzing D:\Program\AIProgram\YoloTrain\BehaviorAI\main.py
+4179 INFO: Processing standard module hook 'hook-PySide6.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4284 INFO: Processing standard module hook 'hook-shiboken6.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4381 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5533 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7361 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9079 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+26656 INFO: Processing standard module hook 'hook-cv2.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+26956 INFO: Processing standard module hook 'hook-numpy.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27421 INFO: Processing standard module hook 'hook-sysconfig.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27537 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27659 INFO: Processing standard module hook 'hook-xml.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27839 INFO: Processing standard module hook 'hook-_ctypes.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27896 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27921 INFO: Processing standard module hook 'hook-difflib.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+27951 INFO: Processing standard module hook 'hook-psutil.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+28784 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+28786 INFO: SetuptoolsInfo: initializing cached setuptools info...
+29809 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+30148 INFO: Processing standard module hook 'hook-ultralytics.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\hooks'
+32831 INFO: Processing standard module hook 'hook-torch.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\hooks'
+35997 INFO: Processing standard module hook 'hook-matplotlib.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36191 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36252 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36387 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36474 INFO: Processing standard module hook 'hook-PIL.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36543 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36780 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36881 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+37422 INFO: Processing standard module hook 'hook-jinja2.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+37725 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+37780 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38329 INFO: Processing standard module hook 'hook-dateutil.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38379 INFO: Processing pre-safe-import-module hook 'hook-six.moves.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+39242 INFO: Processing standard module hook 'hook-certifi.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44321 INFO: Processing standard module hook 'hook-scipy.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+44715 INFO: Processing standard module hook 'hook-scipy.linalg.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+48444 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+48700 INFO: Processing standard module hook 'hook-sqlite3.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+53010 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+53116 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55017 INFO: Processing standard module hook 'hook-fsspec.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+55401 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+55403 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+55524 INFO: Processing standard module hook 'hook-urllib3.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+62257 INFO: Processing standard module hook 'hook-torchvision.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+62305 INFO: Processing standard module hook 'hook-torchvision.io.image.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+63438 INFO: Processing standard module hook 'hook-torchaudio.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+66483 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+69309 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+69631 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+70345 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+70687 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+71991 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+74089 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+75078 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+76268 INFO: Analyzing hidden import 'PySide6.QtSvg'
+76275 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+77427 INFO: Analyzing hidden import 'seaborn'
+77429 ERROR: Hidden import 'seaborn' not found
+77429 INFO: Analyzing hidden import 'tools.HikVoicePlayer'
+77441 INFO: Analyzing hidden import 'tools.site_processors.site5_processor'
+77447 INFO: Processing module hooks (post-graph stage)...
+77693 WARNING: Hidden import "tzdata" not found!
+77694 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+77695 INFO: Matplotlib backend selection method: automatic discovery of used backends
+77713 INFO: Discovered Matplotlib backend(s) via `matplotlib.use()` call in module 'sympy.testing.runtests': ['Agg', 'Agg']
+77715 INFO: The following Matplotlib backends were discovered by scanning for `matplotlib.use()` calls: ['Agg']. If your backend of choice is not in this list, either add a `matplotlib.use()` call to your code, or configure the backend collection via hook options (see: https://pyinstaller.org/en/stable/hooks-config.html#matplotlib-hooks).
+77716 INFO: Selected matplotlib backends: ['Agg']
+77885 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+77919 WARNING: Hidden import "scipy.special._cdflib" not found!
+77989 INFO: Performing binary vs. data reclassification (10020 entries)
+78709 INFO: Looking for ctypes DLLs
+78779 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from D:\Program\AIProgram\YoloTrain\BehaviorAI\.venv\Lib\site-packages\torch\_inductor\codecache.py - only basenames are supported with ctypes imports!
+78912 INFO: Analyzing run-time hooks ...
+78913 INFO: Including custom run-time hook 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\hooks\\rthook_torch_fix.py'
+78926 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+78928 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+78929 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+78931 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+78931 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+78932 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+78939 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+79135 INFO: Creating base_library.zip...
+79149 INFO: Looking for dynamic libraries
+W0408 08:27:54.533000 18860 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+84417 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\shiboken6', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\numpy.libs', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\scipy.libs', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\torch\\lib', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\torchvision', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\torchvision', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\torchvision', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\torchvision']
+84418 INFO: Extra DLL search directories (PATH): ['D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc17/bin', 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\.venv\\Lib\\site-packages\\PySide6']
+86631 WARNING: Library not found: could not resolve 'MSVCR100.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\ClientDemoDll\\libxml2.dll'.
+86633 WARNING: Library not found: could not resolve 'MSVCR90.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\NPQos.dll'.
+86633 WARNING: Library not found: could not resolve 'MSVCR90.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\hlog.dll'.
+86634 WARNING: Library not found: could not resolve 'MSVCP90.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\hlog.dll'.
+86634 WARNING: Library not found: could not resolve 'MSVCR90.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\hpr.dll'.
+86635 WARNING: Library not found: could not resolve 'MSVCP90.dll', dependency of 'D:\\Program\\AIProgram\\YoloTrain\\BehaviorAI\\config\\SDK\\hpr.dll'.
+86822 INFO: Warnings written to D:\Program\AIProgram\YoloTrain\BehaviorAI\build\BehaviorAI\warn-BehaviorAI.txt
+87025 INFO: Graph cross-reference written to D:\Program\AIProgram\YoloTrain\BehaviorAI\build\BehaviorAI\xref-BehaviorAI.html
+87195 INFO: checking PYZ
+87237 INFO: checking PKG
+87237 INFO: Building because D:\Program\AIProgram\YoloTrain\BehaviorAI\main.py changed
+87237 INFO: Building PKG (CArchive) BehaviorAI.pkg
+87273 INFO: Building PKG (CArchive) BehaviorAI.pkg completed successfully.
+87274 INFO: Bootloader D:\Program\AIProgram\YoloTrain\BehaviorAI\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+87274 INFO: checking EXE
+87274 INFO: Rebuilding EXE-00.toc because pkg is more recent
+87275 INFO: Building EXE from EXE-00.toc
+87285 INFO: Copying bootloader EXE to D:\Program\AIProgram\YoloTrain\BehaviorAI\build\BehaviorAI\BehaviorAI.exe
+87288 INFO: Copying icon to EXE
+87329 INFO: Copying 0 resources to EXE
+87329 INFO: Embedding manifest in EXE
+87330 INFO: Appending PKG archive to EXE
+87346 INFO: Fixing EXE headers
+87465 INFO: Building EXE from EXE-00.toc completed successfully.
+87517 INFO: checking COLLECT
+87575 INFO: Removing dir D:\Program\AIProgram\YoloTrain\BehaviorAI\dist\BehaviorAI
+Aborted by user request.

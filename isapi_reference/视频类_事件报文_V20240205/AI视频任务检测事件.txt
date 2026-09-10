@@ -1,0 +1,180 @@
+{
+	"ipAddress":  "172.6.64.7",	
+	/*ro, req, string, 报警设备IPv4地址*/
+	"ipv6Address":  "1080:0:0:0:8:800:200C:417A",	
+	/*ro, opt, string, 报警设备IPv6地址*/
+	"portNo":  80,	
+	/*ro, opt, int, 报警设备端口号*/
+	"protocol":  "HTTP",	
+	/*ro, opt, enum, 传输通信协议类型, subType:string, [HTTP#HTTP,HTTPS#HTTPS,EHome#EHome], desc:传输通信协议HTTP/HTTPS/EHome（萤石透传ISAPI 的时候赋值HTTP；ISUP透传ISAPI 的时候赋值 EHome）protocolType作为历史遗留由平台兼容*/
+	"macAddress":  "01:17:24:45:D9:F4",	
+	/*ro, opt, string, MAC地址*/
+	"channelID":  1,	
+	/*ro, opt, int, 触发报警的设备通道号, desc:触发的视频通道号（1、    在SDK透传ISAPI协议的时候，上传的是 私有协议对应的视频通道号；（2、    在萤石透传ISAPI协议的时候，上传的是 萤石协议对应的视频通道号；（3、    在ISUP透传ISAPI协议的时候，上传的是 ISUP协议对应的视频通道号；*/
+	"dateTime":  "2004-05-03T17:30:08+08:00",	
+	/*ro, req, datetime, 报警触发时间*/
+	"activePostCount":  1,	
+	/*ro, opt, int, 同一个报警已经上传的次数, desc:事件触发频次脉冲事件 定义：事件持续触发（按照设备的检测频率），例如：移动侦测。瞬时事件 定义：区分目标，一个目标触发一次，例如：人脸抓拍activePostCount  在脉冲事件 类型触发的时候，用于区分是否是同一触发源触发的事件。例如：移动侦测，按照设备检测频率会一直上传；如果触发源发生了变化，这个时候计数就可以重新开始了。这个可以作为事件触发频次的方式来集成；*/
+	"eventType":  "AIOP_Video",	
+	/*ro, req, string, 事件类型*/
+	"eventState":  "active",	
+	/*ro, req, enum, 事件状态, subType:string, [active#有效事件,inactive#无效事件], desc:针对持续性事件active – 表示有效事件（开始 或者 无过程状态也使用该字段）；inactive – 表示无效事件（结束）；remark:在心跳类型下，该字段赋值（表示心跳数据,10s上传一次）；*/
+	"eventDescription":  "AI Open Platform Video Detection",	
+	/*ro, req, string, 事件描述, range:[0,128]*/
+	"channelName":  "test",	
+	/*ro, opt, string, 通道名称*/
+	"taskID":  "test",	
+	/*ro, opt, string, 视频任务ID*/
+	"deviceID":  "test0123",	
+	/*ro, opt, string, 设备ID, desc:ehome报警中需返回*/
+	"isDataRetransmission":  true,	
+	/*ro, opt, bool, 重传数据标记, desc:由于网络异常等因素;导致的实时检测的数据上传失败;后设备异常因素恢复后重新上传当时的采集分析数据*/
+	"childDevID":  "33346456112",	
+	/*ro, opt, string, 子设备局部标识, range:[9,32]*/
+	"AIOPData": {},	
+	/*ro, opt, object, 由算法库直接输出；具体的结构体参考算法库提供*/
+	"algorithmInfo": {	
+	/*ro, opt, object, 算法版本信息, desc:二次分析数据必填*/
+		"algorithmId":  "test",	
+		/*ro, opt, string, 算法包Id*/
+		"algoVendorId":  "test",	
+		/*ro, opt, string, 厂商id*/
+		"algoVersionId":  "test",	
+		/*ro, opt, string, 算法版本号id*/
+		"algoChipType":  "test",	
+		/*ro, opt, string, 芯片类型*/
+		"algoModelVersion":  "test"	
+		/*ro, opt, string, 模型版本*/
+	},
+	"url":  "test",	
+	/*ro, opt, string, 对应AIOPData的图片, desc:如果设备支持萤石接入,需要先把图片上传到萤石云,再把返回的URL赋值到这个文本中,走萤石的链路。 如果走云储存的方案,需要先把图片上传到云存储,再把返回的URL赋值到这个文本中,走对应的HCNetSDK、ISUPSDK的链路*/
+	"PID":  "test",	
+	/*ro, opt, string, 对应AIOPData的图片*/
+	"targetInfoList": [	
+	/*ro, opt, array, 目标信息列表, subType:object, range:[0,1], desc:只上报触发事件的目标信息，例如检测未戴安全帽时只上报触发事件的单个目标最优小图和小图对应的背景图，详细目标是什么在AIOPData中获取，具体集成方法参考"AIOP算法集成文档"*/
+		{
+			"targetImage": {	
+			/*ro, opt, object, 最优目标抓拍小图*/
+				"pictureURL":  "test",	
+				/*ro, opt, string, 图片URL, range:[0,512]*/
+				"PID":  "test"	
+				/*ro, opt, string, 图片Id, range:[0,64]*/
+			},
+			"targetBackgroundImage": {	
+			/*ro, opt, object, 最优目标抓拍背景图*/
+				"pictureURL":  "test",	
+				/*ro, opt, string, 图片URL, range:[0,512]*/
+				"PID":  "test"	
+				/*ro, opt, string, 图片Id, range:[0,64]*/
+			},
+			"targetLibImage": {	
+			/*ro, opt, object, 目标所在库的底图*/
+				"pictureURL":  "test",	
+				/*ro, opt, string, 图片URL, range:[0,512]*/
+				"PID":  "test"	
+				/*ro, opt, string, 图片Id, range:[0,64]*/
+			}
+		}
+	],
+	"presetNo":  0,	
+	/*ro, opt, int, 触发报警的预置点号*/
+	"MPID":  "example",	
+	/*ro, opt, string, 模型包ID, range:[0,64], desc:用于区分模型信息*/
+	"MPName":  "test",	
+	/*ro, opt, string, 模型包名称*/
+	"isSecondaryVerificationAlarm":  false,	
+	/*ro, opt, bool, 是否二次分析报警, desc:true-表示普通模型分析后的结果送入到超高精度模型二次验证后产生的报警;false-表示单独模型独立分析产生的报警.无该字段默认false*/
+	"addInfolUrl":  "test",	
+	/*ro, opt, string, 附加信息图片URL, range:[1,1024], desc:对应"AIOPData"的附加信息图片(对于热成像双通道设备，url节点上传产生报警的图片，addInfolUrl节点表示非报警通道的图片)*/
+	"Pictures": [	
+	/*ro, opt, array, 当事件有多张图片时, subType:object, desc:当事件有多张图片时,存储这个数组中,上面的url为展示图片,json中的坐标也是相对于上面url的图片,也就是这个数组中包含上面的url,全分析智能服务器3.3.0增加*/
+		{
+			"pictureType":  "test",	
+			/*ro, req, string, 图片类型, desc:图片类型指定是事件类型的抓拍取证图描述,比如一个违反事件会抓取多个图片,以跨车道为例,有多张抓拍记*/
+			"URL":  "test"	
+			/*ro, req, string, 图片url*/
+		}
+	],
+	"timeStamp":  "2019-12-30T15:29:23+08:00",	
+	/*ro, opt, string, 触发报警的帧的时间戳, desc:iso8601时间格式*/
+	"targetAttrs": {	
+	/*ro, opt, object, 透传字段*/
+		"deviceId":  "1",	
+		/*ro, opt, string, 设备ID*/
+		"deviceChannel":  1,	
+		/*ro, opt, int, 设备通道号*/
+		"deviceName":  "shebei",	
+		/*ro, opt, string, 设备名称, range:[0,128]*/
+		"cameraIndexCode":  "UUIDTest"	
+		/*ro, opt, string, 监控点编号, desc:下发任务时，中心取流方式有此节点（也即:/ISAPI/Intelligent/AIOpenPlatform/videoTask?format=json中Stream.StreamSourceList.TargetAttrs.cameraIndexCode），才返回该节点*/
+	},
+	"AITargetBP": [	
+	/*ro, opt, array, 基准图比对信息, subType:object, range:[0,1], desc:目前只会返回一张,差异最大的背景图*/
+		{
+			"PID":  "test",	
+			/*ro, opt, string, 图片Id, range:[0,64]*/
+			"pictureURL":  "test"	
+			/*ro, opt, string, 图片URL, range:[0,512]*/
+		}
+	],
+	"dotMatrixInfo": {	
+	/*ro, opt, object, 点阵数据（语义分割算法产生的）, desc:点阵数据包括mask点阵数据和probit概率值点阵数据，保存在同一个文件中;mask点阵数据表示目标和非目标的点阵信息（目标从1开始的数值，非目标是0）;probit概率点阵信息是（每个点是目标或者非目标的概率）;有mask信息不一定有Probit（概率）信息，但是有probit信息一定有mask信息*/
+		"compressedUrl":  "test",	
+		/*ro, opt, string, 压缩后的点阵图信息的URL, desc:当设备有配置云存储时，上传云存储,后返回的URL;压缩是指因为点阵信息较大，目前采用lzma的方式进行压缩上传;*/
+		"compressedContentID":  "compresseDotMatrixInfo"	
+		/*ro, opt, string, 压缩后的点阵图信息的二进制数据标识符*/
+	},
+	"sensorList": [	
+	/*ro, opt, array, 报警关联的传感器信息, subType:object*/
+		{
+			"ruleID":  1,	
+			/*ro, opt, int, 传感器报警关联的规则ID*/
+			"nodeID":  1,	
+			/*ro, opt, int, 计算节点ID, desc:来自编排算法json描述文件中的nodeID，当/ISAPI/Intelligent/AIOpenPlatform/capabilities?format=json返回isSupportAlgSorting为ture,节点必须下发*/
+			"sensorInfoList": [	
+			/*ro, opt, array, 传感器信息, subType:object*/
+				{
+					"sensorID":  "test",	
+					/*ro, req, string, 传感器ID*/
+					"sensorType":  "fireSense",	
+					/*ro, req, enum, 传感器类型, subType:string, [fireSense#火焰传感器]*/
+					"fireSenseProperties": {	
+					/*ro, opt, object, 火焰传感器属性, desc:sensorType为fireSense时可选有效*/
+						"flameProperties": {	
+						/*ro, opt, object, 火焰属性*/
+							"enabled":  true,	
+							/*ro, opt, bool, 启用使能*/
+							"value":  "fire"	
+							/*ro, opt, enum, 属性取值, subType:string, [fire#有火,noFire#无火], desc:当sensorType为fireSense时此节点可选有效*/
+						}
+					}
+				}
+			]
+		}
+	],
+	"angleView": {	
+	/*ro, opt, object, 视场角*/
+		"horizontalValue":  0,	
+		/*ro, req, int, 当前水平视场角, range:[0,360], unit:度*/
+		"verticalValue":  0,	
+		/*ro, req, int, 当前垂直视场角, range:[0,360], unit:度*/
+		"visibleRadius":  0,	
+		/*ro, req, int, 当前可视半径, range:[0,1000000], desc:米*/
+		"viewRadiusRange": {	
+		/*ro, opt, object, 可视半径范围*/
+			"maxViewRadius":  0	
+			/*ro, req, int, 最大可视半径, range:[0,100000], desc:米*/
+		}
+	},
+	"centerAngle": {	
+	/*ro, opt, object, 画面中心对应的角度, desc:设备部署在高达几十米的塔上，检测距离长达3000米时，通过画面中心的角度信息，平台会计算出俯仰角等参数，用于平台接入解决标签定位不准的问题。*/
+		"rotateAngelCalibratation":  30.000001,	
+		/*ro, opt, float, 旋转标定值, range:[-180,180], desc:支持SSH命令获取、设置、保存;保留小数点后六位*/
+		"rotateAngel":  30.000001,	
+		/*ro, opt, float, 当前旋转角度, range:[-180,180], desc:支持SSH命令获取、设置、保存;保留小数点后六位*/
+		"verticalCalibratation":  30.000001,	
+		/*ro, opt, float, 垂直标定值, range:[-180,180], desc:支持SSH命令获取、设置、保存;保留小数点后六位*/
+		"verticalAngle":  30.000001	
+		/*ro, opt, float, 当前垂直角度, range:[-180,180], desc:支持SSH命令获取、设置、保存;保留小数点后六位*/
+	}
+}

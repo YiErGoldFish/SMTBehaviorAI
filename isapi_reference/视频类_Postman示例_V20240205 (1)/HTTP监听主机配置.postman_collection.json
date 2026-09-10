@@ -1,0 +1,123 @@
+{
+	"info": {
+		"_postman_id": "41836b65-a3f6-4090-ae53-67fa1316facd",
+		"name": "HTTP监听主机配置",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "获取HTTP监听主机",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "digest",
+					"digest": [
+						{
+							"key": "password",
+							"value": "hik12345",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "string"
+						},
+						{
+							"key": "disableRetryRequest",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "algorithm",
+							"value": "MD5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://10.19.36.101/ISAPI/Event/notification/httpHosts",
+					"protocol": "http",
+					"host": [
+						"10",
+						"19",
+						"36",
+						"101"
+					],
+					"path": [
+						"ISAPI",
+						"Event",
+						"notification",
+						"httpHosts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "配置HTTP监听主机",
+			"request": {
+				"auth": {
+					"type": "digest",
+					"digest": [
+						{
+							"key": "password",
+							"value": "hik12345",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "admin",
+							"type": "string"
+						},
+						{
+							"key": "disableRetryRequest",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "algorithm",
+							"value": "MD5",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<HttpHostNotificationList version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\">\r\n    <HttpHostNotification>\r\n        <id>1</id>\r\n        <url>/test</url>\r\n        <protocolType>HTTP</protocolType>\r\n        <parameterFormatType></parameterFormatType>\r\n        <addressingFormatType>ipaddress</addressingFormatType>\r\n        <ipAddress>10.19.36.111</ipAddress>\r\n        <portNo>8080</portNo>\r\n        <httpAuthenticationMethod></httpAuthenticationMethod>\r\n        <SubscribeEvent>\r\n            <heartbeat>30</heartbeat>\r\n            <eventMode>all</eventMode>\r\n            <EventList>\r\n                <Event>\r\n                    <type>AccessControllerEvent</type>\r\n                    <minorAlarm></minorAlarm>\r\n                    <minorException></minorException>\r\n                    <minorOperation></minorOperation>\r\n                    <minorEvent></minorEvent>\r\n                    <pictureURLType>binary</pictureURLType>\r\n                </Event>\r\n                <Event>\r\n                    <type>IDCardInfoEvent</type>\r\n                    <minorEvent></minorEvent>\r\n                    <pictureURLType>binary</pictureURLType>\r\n                </Event>\r\n            </EventList>\r\n        </SubscribeEvent>\r\n    </HttpHostNotification>\r\n    <HttpHostNotification>\r\n        <id>2</id>\r\n        <url></url>\r\n        <protocolType>HTTP</protocolType>\r\n        <parameterFormatType></parameterFormatType>\r\n        <addressingFormatType>ipaddress</addressingFormatType>\r\n        <ipAddress>0.0.0.0</ipAddress>\r\n        <portNo>0</portNo>\r\n        <httpAuthenticationMethod></httpAuthenticationMethod>\r\n    </HttpHostNotification>\r\n</HttpHostNotificationList>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://10.19.36.14/ISAPI/Event/notification/httpHosts",
+					"protocol": "http",
+					"host": [
+						"10",
+						"19",
+						"36",
+						"14"
+					],
+					"path": [
+						"ISAPI",
+						"Event",
+						"notification",
+						"httpHosts"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
